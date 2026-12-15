@@ -11,43 +11,14 @@ Right now I'm building **Flagmate**, my bachelor's thesis, and looking for an **
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="52%"><a href="https://pipoweb.com"><img src="assets/pipo.png" width="100%" alt="Pipo report for an example domain: score 72, with SSL, cookie banner, DMARC and WordPress findings marked good, warning or critical"></a></td>
-    <td valign="top">
-      <h3>🦉 <a href="https://github.com/albertoyules/pipoweb">Pipo</a></h3>
-      <p>Audits a website <b>from the outside only</b>, with public information and no intrusive scanning, and turns the findings into a report a non-technical owner understands: security headers, GDPR/LSSI, email reputation (SPF, DKIM, DMARC), SEO and speed.</p>
-      <p>A profiling engine detects the CMS and type of site and adapts the checks, including payment gateways in online stores.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>OSINT</code> · <a href="https://pipoweb.com">pipoweb.com</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>👁️ <a href="https://github.com/Viiktor08/JumeXBiometrics">JumeX Lens</a> <sub>team project</sub></h3>
-      <p>Face recognition that enrols, verifies and identifies people, built to resist glasses, masks and occlusions. YuNet detection, ArcFace embeddings, an encrypted and signed template store and a documented threat model.</p>
-      <p>EER below 1% on LFW. We also red-teamed a rival group's system.</p>
-      <p><code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>Docker</code></p>
-    </td>
-    <td width="52%"><a href="https://github.com/Viiktor08/JumeXBiometrics"><img src="assets/jumex-lens.png" width="100%" alt="JumeX Lens web app on the verification screen, with the five-step pipeline from photo to 1:1 comparison"></a></td>
-  </tr>
-  <tr>
-    <td width="52%"><a href="https://github.com/Viiktor08/JumeX"><img src="assets/jumex-sbom.png" width="100%" alt="JumeX analysis result: the project fails its security criteria with 28 vulnerabilities"></a></td>
-    <td valign="top">
-      <h3>📦 <a href="https://github.com/Viiktor08/JumeX">JumeX SBOM</a> <sub>team project</sub></h3>
-      <p>Reads the SBOM of an IoT project, matches its components against CVE/NVD data and uses an LLM to decide which vulnerabilities to fix first, then checks the project against security criteria.</p>
-      <p><code>Flask</code> <code>MariaDB</code> <code>LLM</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🚩 Flagmate <sub>in development</sub></h3>
-      <p>My bachelor's thesis: a capture-the-flag platform that adapts to each learner's level in every area, with time-based scoring, leagues, community challenges and an AI referee against cheating.</p>
-      <p>Will be released as open source in 2027.</p>
-      <p><code>Full stack</code> <code>AI agents</code> <code>Containers</code></p>
-    </td>
-    <td width="52%"><img src="assets/flagmate.svg" width="100%" alt="Flagmate preview: a smiling flag mascot and progress bars for Web, Crypto and Forensics"></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/albertoyules/pipoweb"><img src="assets/card-pipo.svg" width="49%" alt="Pipo: passive web-security audit for small businesses, explained in plain language. Python, FastAPI, OSINT. Live."></a>
+  <a href="https://github.com/Viiktor08/JumeXBiometrics"><img src="assets/card-jumex-lens.svg" width="49%" alt="JumeX Lens: face recognition with ArcFace and YuNet, encrypted and signed templates, EER below 1% on LFW. Team project."></a>
+  <a href="https://github.com/Viiktor08/JumeX"><img src="assets/card-jumex-sbom.svg" width="49%" alt="JumeX SBOM: matches the SBOM of an IoT project against CVE/NVD and uses an LLM to prioritise fixes. Team project."></a>
+  <img src="assets/card-flagmate.svg" width="49%" alt="Flagmate: my bachelor's thesis, adaptive capture-the-flag challenges with an AI referee. In development.">
+</p>
+
+<p align="center"><sub>Pipo is live at <a href="https://pipoweb.com">pipoweb.com</a> · JumeX Lens and JumeX SBOM are team projects at the University of Málaga · Flagmate goes open source in 2027</sub></p>
 
 <details>
 <summary><b>More from university</b></summary>

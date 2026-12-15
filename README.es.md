@@ -11,43 +11,14 @@ Ahora mismo estoy construyendo **Flagmate**, mi TFG, y busco **prácticas o un p
 
 ## Proyectos
 
-<table>
-  <tr>
-    <td width="52%"><a href="https://pipoweb.com"><img src="assets/pipo.png" width="100%" alt="Informe de Pipo para un dominio de ejemplo: nota 72, con hallazgos de SSL, banner de cookies, DMARC y WordPress marcados como bien, aviso o crítico"></a></td>
-    <td valign="top">
-      <h3>🦉 <a href="https://github.com/albertoyules/pipoweb">Pipo</a></h3>
-      <p>Audita una web <b>solo desde fuera</b>, con información pública y sin escaneos intrusivos, y convierte los hallazgos en un informe que entiende cualquier dueño de negocio: cabeceras de seguridad, RGPD/LSSI, reputación del correo (SPF, DKIM, DMARC), SEO y velocidad.</p>
-      <p>Un motor de perfilado detecta el CMS y el tipo de web y adapta las comprobaciones, incluidas las pasarelas de pago de las tiendas online.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>OSINT</code> · <a href="https://pipoweb.com">pipoweb.com</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>👁️ <a href="https://github.com/Viiktor08/JumeXBiometrics">JumeX Lens</a> <sub>proyecto en equipo</sub></h3>
-      <p>Reconocimiento facial que inscribe, verifica e identifica personas, pensado para aguantar gafas, mascarillas y oclusiones. Detección con YuNet, embeddings ArcFace, base de plantillas cifrada y firmada, y modelo de amenazas documentado.</p>
-      <p>EER por debajo del 1 % en LFW. También auditamos el sistema de un equipo rival.</p>
-      <p><code>Python</code> <code>ArcFace</code> <code>OpenCV</code> <code>Docker</code></p>
-    </td>
-    <td width="52%"><a href="https://github.com/Viiktor08/JumeXBiometrics"><img src="assets/jumex-lens.png" width="100%" alt="La web de JumeX Lens en la pantalla de verificación, con los cinco pasos desde la foto hasta la comparación 1:1"></a></td>
-  </tr>
-  <tr>
-    <td width="52%"><a href="https://github.com/Viiktor08/JumeX"><img src="assets/jumex-sbom.png" width="100%" alt="Resultado de JumeX: el proyecto no cumple los criterios de seguridad, con 28 vulnerabilidades"></a></td>
-    <td valign="top">
-      <h3>📦 <a href="https://github.com/Viiktor08/JumeX">JumeX SBOM</a> <sub>proyecto en equipo</sub></h3>
-      <p>Lee el SBOM de un proyecto IoT, cruza sus componentes con CVE/NVD y usa un LLM para decidir qué vulnerabilidades arreglar primero; después comprueba si el proyecto cumple los criterios de seguridad.</p>
-      <p><code>Flask</code> <code>MariaDB</code> <code>LLM</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🚩 Flagmate <sub>en desarrollo</sub></h3>
-      <p>Mi TFG: una plataforma de retos tipo CTF que se adapta al nivel de cada persona en cada área, con puntuación por tiempo, ligas, retos de la comunidad y un árbitro con IA contra las trampas.</p>
-      <p>Se publicará como código abierto en 2027.</p>
-      <p><code>Full stack</code> <code>Agentes de IA</code> <code>Contenedores</code></p>
-    </td>
-    <td width="52%"><img src="assets/flagmate.svg" width="100%" alt="Vista previa de Flagmate: una bandera sonriente y barras de progreso de Web, Crypto y Forensics"></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/albertoyules/pipoweb"><img src="assets/card-pipo.svg" width="49%" alt="Pipo: auditoría pasiva de seguridad web para pequeños negocios, explicada en lenguaje claro. Python, FastAPI, OSINT. En producción."></a>
+  <a href="https://github.com/Viiktor08/JumeXBiometrics"><img src="assets/card-jumex-lens.svg" width="49%" alt="JumeX Lens: reconocimiento facial con ArcFace y YuNet, plantillas cifradas y firmadas, EER por debajo del 1 % en LFW. Proyecto en equipo."></a>
+  <a href="https://github.com/Viiktor08/JumeX"><img src="assets/card-jumex-sbom.svg" width="49%" alt="JumeX SBOM: cruza el SBOM de un proyecto IoT con CVE/NVD y usa un LLM para priorizar arreglos. Proyecto en equipo."></a>
+  <img src="assets/card-flagmate.svg" width="49%" alt="Flagmate: mi TFG, retos CTF adaptativos con un árbitro de IA. En desarrollo.">
+</p>
+
+<p align="center"><sub>Pipo está en producción en <a href="https://pipoweb.com">pipoweb.com</a> · JumeX Lens y JumeX SBOM son proyectos en equipo de la Universidad de Málaga · Flagmate será código abierto en 2027</sub></p>
 
 <details>
 <summary><b>Más de la universidad</b></summary>

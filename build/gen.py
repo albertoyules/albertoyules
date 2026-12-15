@@ -178,5 +178,5 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for t in THEMES:
         open(os.path.join(OUT, f"header-{t}.svg"), "w").write(header(t))
-    open(os.path.join(OUT, "flagmate.svg"), "w").write(flagmate())
+    open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "screens", "flagmate.svg"), "w").write(flagmate())
     print("ok")
