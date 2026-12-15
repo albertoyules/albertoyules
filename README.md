@@ -1,10 +1,13 @@
-<img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami prints Alberto Yules, Cybersecurity and AI student at the University of Málaga; a passive Pipo scan scores a site 72/100; Flagmate, the bachelor's thesis, is being built.">
+<img src="assets/header-decrypt.svg" width="100%" alt="Alberto Yules, Cybersecurity and AI student at the University of Málaga. The name appears encrypted and decrypts letter by letter.">
 
 <p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 
 Fourth-year student of the BSc in **Cybersecurity and Artificial Intelligence** at the University of Málaga. I like taking an idea all the way to something people can use: a scanner that small businesses run on their own websites, a face recognition system that survives an attack from another team, a platform to learn security by playing.
 
 Right now I'm building **Flagmate**, my bachelor's thesis, and looking for an **internship or junior role** in cybersecurity, secure software development or applied AI.
+
+
+<img src="assets/terminal.svg" width="100%" alt="Animated terminal: my focus areas; a passive Pipo scan scores a site 72/100; Flagmate, the bachelor's thesis, is being built.">
 
 ## Selected work
 

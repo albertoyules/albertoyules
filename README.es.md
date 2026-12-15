@@ -1,10 +1,13 @@
-<img src="assets/terminal.svg" width="100%" alt="Terminal animado: whoami muestra Alberto Yules, estudiante de Ciberseguridad e IA en la Universidad de Málaga; un escaneo pasivo de Pipo puntúa una web con 72/100; Flagmate, el TFG, está en construcción.">
+<img src="assets/header-decrypt.svg" width="100%" alt="Alberto Yules, estudiante de Ciberseguridad e IA en la Universidad de Málaga. El nombre aparece cifrado y se descifra letra a letra.">
 
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
 
 Estudiante de 4.º del **Grado en Ciberseguridad e Inteligencia Artificial** en la Universidad de Málaga. Me gusta llevar una idea hasta algo que la gente pueda usar: un escáner que los pequeños negocios pasan a su propia web, un sistema de reconocimiento facial que aguanta el ataque de otro equipo, una plataforma para aprender seguridad jugando.
 
 Ahora mismo estoy construyendo **Flagmate**, mi TFG, y busco **prácticas o un puesto junior** en ciberseguridad, desarrollo seguro o IA aplicada.
+
+
+<img src="assets/terminal.svg" width="100%" alt="Terminal animado: mis áreas; un escaneo pasivo de Pipo puntúa una web con 72/100; Flagmate, el TFG, está en construcción.">
 
 ## Proyectos
 

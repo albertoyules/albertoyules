@@ -4,7 +4,7 @@ With 'reduce motion' turned on, the final frame is shown without animation."""
 import os
 from gen import text, width, OUT
 
-W, H = 1000, 452
+W, H = 1000, 396
 FS = 16            # font size
 LH = 27            # line height
 X0, Y0 = 34, 92    # first baseline
@@ -18,9 +18,6 @@ PROMPT = [("alberto@uma", "user", "monob"), (":", "sym", "mono"), ("~", "path", 
 
 # (kind, segments). Segments: (text, colour key, font)
 SCRIPT = [
-    ("cmd", "whoami"),
-    ("out", [("Alberto Yules", "name", "monob"), ("  ·  Cybersecurity & AI student, University of Málaga", "out", "mono")]),
-    ("gap", None),
     ("cmd", "cat focus.txt"),
     ("out", [("> ", "user", "mono"), ("web security   ", "cmd", "mono"), ("> ", "user", "mono"), ("biometrics   ", "cmd", "mono"),
              ("> ", "user", "mono"), ("IoT/OT security   ", "cmd", "mono"), ("> ", "user", "mono"), ("applied AI", "cmd", "mono")]),
@@ -96,8 +93,7 @@ def svg():
     body, css, T = build()
     title = "alberto@uma: ~"
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img">',
-         "<title>Terminal: whoami prints Alberto Yules, Cybersecurity and AI student at the University of Málaga. "
-         "Focus: web security, biometrics, IoT/OT security, applied AI. A passive Pipo scan finds a valid TLS certificate, "
+         "<title>Terminal. Focus: web security, biometrics, IoT/OT security, applied AI. A passive Pipo scan finds a valid TLS certificate, "
          "a missing DMARC record and an outdated CMS, score 72 of 100. Flagmate, the bachelor's thesis, is being built.</title>",
          "<style>@media (prefers-reduced-motion:no-preference){" + "".join(css) + "}</style>",
          f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="{C["bg"]}" stroke="{C["border"]}" stroke-width="1.5"/>',
